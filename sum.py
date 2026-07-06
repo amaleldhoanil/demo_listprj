@@ -11,3 +11,5 @@ def sum_list(num):
 list = [1, 2, 3, 4, 5,[5,7]]
 f_sum=sum_list(list)
 print(f"The sum of the list is: {f_sum}")
+
+# demo
